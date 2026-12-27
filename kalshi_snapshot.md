@@ -1,5 +1,5 @@
 # Patroclus Kalshi Longshot-Bias Underwriting Snapshot (v3.1)
-**Timestamp:** `2026-12-26T05:44:10.702610+00:00`  
+**Timestamp:** `2026-12-27T05:35:25.256564+00:00`  
 **Repository:** [https://github.com/chrisdonreynolds/patroclus](https://github.com/chrisdonreynolds/patroclus)  
 
 ## 1. Liquid Bankroll & Kelly Sizing Guardrails
@@ -10,53 +10,53 @@
 * **Dry Powder Reserve (85% Min):** `$170.00`
 
 ## 2. Scanner Diagnostics Funnel (v3.1 Per-Bucket Telemetry)
-* **Open Non-Parlay Markets Scanned:** `15624`
-* **In Expiration Window (8h - 168h):** `7497` (Bucket A: `367`, Bucket B: `643`, Bucket C: `6487`)
-* **Passed Preliminary Two-Sided Quote Gate:** `1098` (A: `128`, B: `139`, C: `831`)
-* **Non-Empty Orderbooks Retrieved (`orderbook_fp`):** `1098`
-* **Passed Bucket Spread & Depth Gate:** `144` (A: `55`, B: `2`, C: `87`)
-* **Passed Strike-vs-Oracle Tail Gate:** `141` (A: `53`, B: `1`, C: `87`)
+* **Open Non-Parlay Markets Scanned:** `15357`
+* **In Expiration Window (8h - 168h):** `7119` (Bucket A: `368`, Bucket B: `643`, Bucket C: `6108`)
+* **Passed Preliminary Two-Sided Quote Gate:** `1160` (A: `140`, B: `110`, C: `910`)
+* **Non-Empty Orderbooks Retrieved (`orderbook_fp`):** `1160`
+* **Passed Bucket Spread & Depth Gate:** `189` (A: `59`, B: `1`, C: `129`)
+* **Passed Strike-vs-Oracle Tail Gate:** `186` (A: `56`, B: `1`, C: `129`)
 
 ## 3. Top 3 Orthogonal Picks (1 Per Bucket)
-* **BUCKET_A_WEATHER_ATMOSPHERIC:** [`KXHIGHCHI-26DEC26-B47.5`](https://kalshi.com/markets/kxhighchi-26dec26) — Will the maximum temperature be 47-48° on Dec 26, 2026? (47° to 48°)  
+* **BUCKET_A_WEATHER_ATMOSPHERIC:** [`KXSNOWNYE-31DEC26-MKE`](https://kalshi.com/markets/kxsnownye-31dec26) — Will it snow in Milwaukee on New Year's Eve? (Milwaukee)  
   * **Action:** Buy No (Limit) @ **82c** x **12 contracts** (Risk `$9.84` to win `$2.16` / `+21.95%`)  
-  * **Book:** Yes Bid `17c` / No Bid `80c` | Spread `3c` | Book Depth `8019` | Expires `38.26h`  
-  * **Oracle Proof:** NWS KMDW forecast high (2026-12-26) is 44.0F; bracket 47.0F-48.0F sits +3.0F above forecast.
-* **BUCKET_B_MACRO_ENERGY_COMMODITY:** [`KXWTI-26DEC2918-T82.99`](https://kalshi.com/markets/kxwti-26dec2918) — Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Dec 29, 2026? (Above $82.99)  
+  * **Book:** Yes Bid `16c` / No Bid `81c` | Spread `3c` | Book Depth `11928` | Expires `129.41h`  
+  * **Oracle Proof:** Independent longshot bid at 16c Yes (81c No bid, 3c two-sided spread across 24 event market(s)).
+* **BUCKET_B_MACRO_ENERGY_COMMODITY:** [`KXWTI-26DEC2918-T83.49`](https://kalshi.com/markets/kxwti-26dec2918) — Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 29, 2026? (Above $83.49)  
+  * **Action:** Buy No (Limit) @ **91c** x **10 contracts** (Risk `$9.10` to win `$0.90` / `+9.89%`)  
+  * **Book:** Yes Bid `6c` / No Bid `90c` | Spread `4c` | Book Depth `2413` | Expires `65.91h`  
+  * **Oracle Proof:** Independent longshot bid at 6c Yes (90c No bid, 4c two-sided spread across 30 event market(s)).
+* **BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE:** [`KXUAEPLGAME-26DEC29AINAJM-TIE`](https://kalshi.com/markets/kxuaeplgame-26dec29ainajm) — Tie is the result (Tie)  
   * **Action:** Buy No (Limit) @ **84c** x **11 contracts** (Risk `$9.24` to win `$1.76` / `+19.05%`)  
-  * **Book:** Yes Bid `13c` / No Bid `83c` | Spread `4c` | Book Depth `2571` | Expires `89.76h`  
-  * **Oracle Proof:** Independent longshot bid at 13c Yes (83c No bid, 4c two-sided spread across 30 event market(s)).
-* **BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE:** [`KXUAEPLGAME-26DEC30SAHITT-ITT`](https://kalshi.com/markets/kxuaeplgame-26dec30sahitt) — Ittihad Kalba wins (Ittihad Kalba)  
-  * **Action:** Buy No (Limit) @ **83c** x **12 contracts** (Risk `$9.96` to win `$2.04` / `+20.48%`)  
-  * **Book:** Yes Bid `16c` / No Bid `82c` | Spread `2c` | Book Depth `39538` | Expires `106.18h`  
-  * **Oracle Proof:** Independent longshot bid at 16c Yes (82c No bid, 2c two-sided spread across 3 event market(s)).
+  * **Book:** Yes Bid `15c` / No Bid `83c` | Spread `2c` | Book Depth `40545` | Expires `61.16h`  
+  * **Oracle Proof:** Independent longshot bid at 15c Yes (83c No bid, 2c two-sided spread across 3 event market(s)).
 
 ## 4. Top Uncrowded Maker 'No' Underwriting Candidates
 
 | Rank | Ticker | Bucket | Yes Bid | No Bid | Maker No Bid | Contracts | Spread | Book Depth | Net Return % | Hours Left |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | [KXHIGHCHI-26DEC26-B47.5](https://kalshi.com/markets/kxhighchi-26dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 17c | 80c | **82c** | **12** (`$9.84`) | 3c | 8019 | +21.95% | 38.26h |
-| 2 | [KXRAINNYE-31DEC26-HOU](https://kalshi.com/markets/kxrainnye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 15c | 81c | **82c** | **12** (`$9.84`) | 4c | 9822 | +21.95% | 153.26h |
-| 3 | [KXRAINNYE-31DEC26-MKE](https://kalshi.com/markets/kxrainnye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 14c | 83c | **84c** | **11** (`$9.24`) | 3c | 6643 | +19.05% | 153.26h |
-| 4 | [KXRAINPVDM-26DEC-11](https://kalshi.com/markets/kxrainpvdm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 14c | 83c | **84c** | **11** (`$9.24`) | 3c | 3023 | +19.05% | 167.26h |
-| 5 | [KXRAINWPBM-26DEC-8](https://kalshi.com/markets/kxrainwpbm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 12c | 83c | **84c** | **11** (`$9.24`) | 5c | 3913 | +19.05% | 167.26h |
-| 6 | [KXRAINLAXM-26DEC-6](https://kalshi.com/markets/kxrainlaxm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 12c | 84c | **85c** | **11** (`$9.35`) | 4c | 25587 | +17.65% | 167.26h |
-| 7 | [KXSNOWNYE-31DEC26-IND](https://kalshi.com/markets/kxsnownye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 10c | 87c | **88c** | **11** (`$9.68`) | 3c | 7356 | +13.64% | 153.26h |
-| 8 | [KXRAINORLM-26DEC-4](https://kalshi.com/markets/kxrainorlm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 12c | 81c | **82c** | **12** (`$9.84`) | 7c | 3232 | +21.95% | 167.26h |
-| 9 | [KXWTI-26DEC2918-T82.99](https://kalshi.com/markets/kxwti-26dec2918) | BUCKET_B_MACRO_ENERGY_COMMODITY | 13c | 83c | **84c** | **11** (`$9.24`) | 4c | 2571 | +19.05% | 89.76h |
-| 10 | [KXUAEPLGAME-26DEC30SAHITT-ITT](https://kalshi.com/markets/kxuaeplgame-26dec30sahitt) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 82c | **83c** | **12** (`$9.96`) | 2c | 39538 | +20.48% | 106.18h |
-| 11 | [KXEPSTEINLIST-27JAN-LDIC](https://kalshi.com/markets/kxepsteinlist-27jan) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 17c | 80c | **82c** | **12** (`$9.84`) | 3c | 69766 | +21.95% | 153.26h |
-| 12 | [KXUAEPLGAME-26DEC29AINAJM-TIE](https://kalshi.com/markets/kxuaeplgame-26dec29ainajm) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 14c | 83c | **84c** | **11** (`$9.24`) | 3c | 33748 | +19.05% | 85.01h |
-| 13 | [KXNOTE10Y-26DEC31-T5.09](https://kalshi.com/markets/kxnote10y-26dec31) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 81c | **82c** | **12** (`$9.84`) | 3c | 43854 | +21.95% | 133.26h |
-| 14 | [KXBIGGESTQUAKEMONTH-31DEC26-7.2](https://kalshi.com/markets/kxbiggestquakemonth-31dec26) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 17c | 80c | **82c** | **12** (`$9.84`) | 3c | 13924 | +21.95% | 153.26h |
-| 15 | [KXEGYPLGAME-26DEC29DEGASY-ASY](https://kalshi.com/markets/kxegyplgame-26dec29degasy) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 47336 | +19.05% | 84.26h |
-| 16 | [KXUAEPLGAME-26DEC30ALWHAT-TIE](https://kalshi.com/markets/kxuaeplgame-26dec30alwhat) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 14c | 82c | **83c** | **12** (`$9.96`) | 4c | 32443 | +20.48% | 106.18h |
-| 17 | [KXLIGAPORTUGALSPREAD-26DEC28CSMBRA-BRA3](https://kalshi.com/markets/kxligaportugalspread-26dec28csmbra) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 12c | 86c | **87c** | **11** (`$9.57`) | 2c | 12205 | +14.94% | 64.26h |
-| 18 | [KXAPRPOTUS-27JAN01-38.2](https://kalshi.com/markets/kxaprpotus-27jan01) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 14c | 82c | **83c** | **12** (`$9.96`) | 4c | 40727 | +20.48% | 154.26h |
-| 19 | [KXMODELHIGH-27-1550-CHAT](https://kalshi.com/markets/kxmodelhigh-27-1550) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 81c | **82c** | **12** (`$9.84`) | 4c | 55272 | +21.95% | 153.26h |
-| 20 | [KXSOLD-27JAN0117-T64.9999](https://kalshi.com/markets/kxsold-27jan0117) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 133756 | +19.05% | 160.35h |
-| 21 | [KXUAEPLGAME-26DEC29AINAJM-AJM](https://kalshi.com/markets/kxuaeplgame-26dec29ainajm) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 10c | 88c | **89c** | **11** (`$9.79`) | 2c | 29697 | +12.36% | 85.01h |
-| 22 | [KXBIGGESTQUAKEMONTH-31DEC26-7.4](https://kalshi.com/markets/kxbiggestquakemonth-31dec26) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 12c | 86c | **87c** | **11** (`$9.57`) | 2c | 9362 | +14.94% | 153.26h |
-| 23 | [KXPCSALAW-26DEC-27JAN01](https://kalshi.com/markets/kxpcsalaw-26dec) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 14c | 80c | **82c** | **12** (`$9.84`) | 6c | 68573 | +21.95% | 153.26h |
-| 24 | [KXISRPLGAME-26DEC29PETMAH-PET](https://kalshi.com/markets/kxisrplgame-26dec29petmah) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 11c | 86c | **87c** | **11** (`$9.57`) | 3c | 21690 | +14.94% | 87.01h |
-| 25 | [KXUAEPLGAME-26DEC30JAZBNY-BNY](https://kalshi.com/markets/kxuaeplgame-26dec30jazbny) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 11c | 85c | **86c** | **11** (`$9.46`) | 4c | 25902 | +16.28% | 109.01h |
+| 1 | [KXSNOWNYE-31DEC26-MKE](https://kalshi.com/markets/kxsnownye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 16c | 81c | **82c** | **12** (`$9.84`) | 3c | 11928 | +21.95% | 129.41h |
+| 2 | [KXRAINWPBM-26DEC-8](https://kalshi.com/markets/kxrainwpbm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 15c | 82c | **83c** | **12** (`$9.96`) | 3c | 4985 | +20.48% | 143.41h |
+| 3 | [KXHIGHLAX-26DEC27-T71](https://kalshi.com/markets/kxhighlax-26dec27) | BUCKET_A_WEATHER_ATMOSPHERIC | 10c | 88c | **89c** | **11** (`$9.79`) | 2c | 14647 | +12.36% | 38.41h |
+| 4 | [KXSNOWNYE-31DEC26-CMH](https://kalshi.com/markets/kxsnownye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 14c | 84c | **85c** | **11** (`$9.35`) | 2c | 12851 | +17.65% | 129.41h |
+| 5 | [KXRAINORLM-26DEC-4](https://kalshi.com/markets/kxrainorlm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 14c | 81c | **82c** | **12** (`$9.84`) | 5c | 6200 | +21.95% | 143.41h |
+| 6 | [KXRAINNYE-31DEC26-MKE](https://kalshi.com/markets/kxrainnye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 11c | 87c | **88c** | **11** (`$9.68`) | 2c | 7676 | +13.64% | 129.41h |
+| 7 | [KXRAINNYCM-26DEC-10](https://kalshi.com/markets/kxrainnycm-26dec) | BUCKET_A_WEATHER_ATMOSPHERIC | 10c | 86c | **87c** | **11** (`$9.57`) | 4c | 9751 | +14.94% | 129.41h |
+| 8 | [KXRAINNYE-31DEC26-PIT](https://kalshi.com/markets/kxrainnye-31dec26) | BUCKET_A_WEATHER_ATMOSPHERIC | 9c | 88c | **89c** | **11** (`$9.79`) | 3c | 5475 | +12.36% | 129.41h |
+| 9 | [KXWTI-26DEC2918-T83.49](https://kalshi.com/markets/kxwti-26dec2918) | BUCKET_B_MACRO_ENERGY_COMMODITY | 6c | 90c | **91c** | **10** (`$9.10`) | 4c | 2413 | +9.89% | 65.91h |
+| 10 | [KXUAEPLGAME-26DEC29AINAJM-TIE](https://kalshi.com/markets/kxuaeplgame-26dec29ainajm) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 40545 | +19.05% | 61.16h |
+| 11 | [KXEFLL1TOTAL-26DEC29SHWMAT-5](https://kalshi.com/markets/kxefll1total-26dec29shwmat) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 80c | **82c** | **12** (`$9.84`) | 4c | 11515 | +21.95% | 66.16h |
+| 12 | [KXEFLL1TOTAL-26DEC29PAMKD-5](https://kalshi.com/markets/kxefll1total-26dec29pamkd) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 80c | **82c** | **12** (`$9.84`) | 4c | 11641 | +21.95% | 66.16h |
+| 13 | [KXTORNADO-26DEC-100](https://kalshi.com/markets/kxtornado-26dec) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 17c | 81c | **82c** | **12** (`$9.84`) | 2c | 20044 | +21.95% | 129.41h |
+| 14 | [KXUAEPLGAME-26DEC30SAHITT-ITT](https://kalshi.com/markets/kxuaeplgame-26dec30sahitt) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 82c | **83c** | **12** (`$9.96`) | 3c | 41925 | +20.48% | 82.33h |
+| 15 | [KXUAEPLGAME-26DEC30JAZBNY-TIE](https://kalshi.com/markets/kxuaeplgame-26dec30jazbny) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 80c | **82c** | **12** (`$9.84`) | 4c | 34161 | +21.95% | 85.16h |
+| 16 | [KXUAEPLGAME-26DEC30ALWHAT-TIE](https://kalshi.com/markets/kxuaeplgame-26dec30alwhat) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 82c | **83c** | **12** (`$9.96`) | 3c | 33322 | +20.48% | 82.33h |
+| 17 | [KXLIGAPORTUGALSPREAD-26DEC29CASFAM-FAM2](https://kalshi.com/markets/kxligaportugalspread-26dec29casfam) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 17c | 81c | **82c** | **12** (`$9.84`) | 2c | 13802 | +21.95% | 65.16h |
+| 18 | [KXEFLL1TOTAL-26DEC29STOHUD-5](https://kalshi.com/markets/kxefll1total-26dec29stohud) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 81c | **82c** | **12** (`$9.84`) | 4c | 12653 | +21.95% | 66.16h |
+| 19 | [KXNYTHEAD-26DEC-T2](https://kalshi.com/markets/kxnythead-26dec) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 16c | 80c | **82c** | **12** (`$9.84`) | 4c | 5110 | +21.95% | 129.41h |
+| 20 | [KXEFLL1GAME-26DEC29WIMLUT-WIM](https://kalshi.com/markets/kxefll1game-26dec29wimlut) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 81c | **82c** | **12** (`$9.84`) | 4c | 31735 | +21.95% | 65.16h |
+| 21 | [KXEFLL1TOTAL-26DEC29BROOXU-5](https://kalshi.com/markets/kxefll1total-26dec29brooxu) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 14409 | +19.05% | 66.16h |
+| 22 | [KXEFLCHAMPIONSHIPTOTAL-26DEC29SWAQPR-5](https://kalshi.com/markets/kxeflchampionshiptotal-26dec29swaqpr) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 82c | **83c** | **12** (`$9.96`) | 3c | 23676 | +20.48% | 66.16h |
+| 23 | [KXAINEURALESE-27](https://kalshi.com/markets/kxaineuralese-27) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 82c | **83c** | **12** (`$9.96`) | 3c | 40599 | +20.48% | 129.41h |
+| 24 | [KXEFLCHAMPIONSHIPTOTAL-26DEC29WBAPNE-5](https://kalshi.com/markets/kxeflchampionshiptotal-26dec29wbapne) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 25252 | +19.05% | 66.16h |
+| 25 | [KXEGYPLGAME-26DEC29DEGASY-ASY](https://kalshi.com/markets/kxegyplgame-26dec29degasy) | BUCKET_C_CORPORATE_PROCEDURAL_ENTERTAINMENT_SPACE | 15c | 83c | **84c** | **11** (`$9.24`) | 2c | 48188 | +19.05% | 60.41h |
